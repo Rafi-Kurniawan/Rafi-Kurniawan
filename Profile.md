@@ -1,6 +1,6 @@
 <!-- Header: Capsule Render -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=220&section=header&text=Halo,%20Saya%20Nama%20Kamu&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Informatics%20Student&descSize=18&descAlignY=58&animation=fadeIn" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:414868,100:7aa2f7&height=220&section=header&text=Halo,%20Saya%20Rafi%20Kurniawan&fontColor=ffffff&fontSize=42&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Informatics%20Student&descSize=18&descAlignY=58&animation=fadeIn" alt="Header Banner" />
 </div>
 
 <!-- Social Badges -->
