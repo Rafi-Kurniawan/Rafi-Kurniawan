@@ -40,11 +40,20 @@
 ## 🛠️ Tech Stack & Tools
 
 <!-- Skill Icons -->
-<div align="center">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,php,laravel,python,mysql,postgres,git,github,vscode,figma,docker&perline=9&theme=dark" alt="Skill Icons" />
-  </a>
-</div>
+#### Core Tech Stacks
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,kotlin&theme=dark" alt="Core Tech Stacks" />
+</a>
+
+#### Other Tech Stacks
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,vite,astro,nodejs,express,php,laravel,go,redux,prisma,mysql,postgres,firebase,supabase&perline=9&theme=dark" alt="Other Tech Stacks" />
+</a>
+
+#### Tools
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=vscode,androidstudio,postman,github,notion&theme=dark" alt="Tools" />
+</a>
 
 ---
 
