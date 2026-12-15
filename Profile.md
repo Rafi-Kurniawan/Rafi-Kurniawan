@@ -42,12 +42,12 @@
 <!-- Skill Icons -->
 #### Core Tech Stacks
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,kotlin&theme=dark" alt="Core Tech Stacks" />
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,php,kotlin&theme=dark" alt="Core Tech Stacks" />
 </a>
 
 #### Other Tech Stacks
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,vite,astro,nodejs,express,php,laravel,go,redux,prisma,mysql,postgres,firebase,supabase&perline=9&theme=dark" alt="Other Tech Stacks" />
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,vite,python,nodejs,express,laravel,go,java,prisma,mysql,postgres,firebase,supabase&perline=9&theme=dark" alt="Other Tech Stacks" />
 </a>
 
 #### Tools
